@@ -1,0 +1,27 @@
+[
+{
+  "directory": "/Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin22-g++-12   -O3 -DNDEBUG -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -Wall -Wextra -pedantic -g -std=gnu++17 -o CMakeFiles/sentiment.dir/main.cpp.o -c /Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/main.cpp",
+  "file": "/Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/main.cpp"
+},
+{
+  "directory": "/Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin22-g++-12   -O3 -DNDEBUG -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -Wall -Wextra -pedantic -g -std=gnu++17 -o CMakeFiles/sentiment.dir/DSString.cpp.o -c /Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/DSString.cpp",
+  "file": "/Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/DSString.cpp"
+},
+{
+  "directory": "/Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin22-g++-12   -O3 -DNDEBUG -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -Wall -Wextra -pedantic -g -std=gnu++17 -o CMakeFiles/sentiment.dir/porter2_stemmer.cpp.o -c /Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/porter2_stemmer.cpp",
+  "file": "/Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/porter2_stemmer.cpp"
+},
+{
+  "directory": "/Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin22-g++-12   -O3 -DNDEBUG -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -Wall -Wextra -pedantic -g -std=gnu++17 -o CMakeFiles/test_DSString.dir/test_DSString.cpp.o -c /Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/test_DSString.cpp",
+  "file": "/Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/test_DSString.cpp"
+},
+{
+  "directory": "/Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin22-g++-12   -O3 -DNDEBUG -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -Wall -Wextra -pedantic -g -std=gnu++17 -o CMakeFiles/test_DSString.dir/DSString.cpp.o -c /Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/DSString.cpp",
+  "file": "/Users/fan/Documents/GitHub/2341projects/assignment-2-don-t-be-sentimental-jialeFan1/DSString.cpp"
+}
+]
